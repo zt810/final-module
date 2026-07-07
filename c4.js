@@ -9,9 +9,9 @@ class CongNhan {
 }
 
 let danhSachCongNhan = [
-    new CongNhan("Trương Tấn C", "11-11-1999", "huế", 2000, "Abc"),
-    new CongNhan("Trương Tấn A", "11-11-1997", "quảng nam", 2000, "Abc"),
-    new CongNhan("Trương Tấn B", "11-11-1998", "đà nẵng", 2000, "Abc")
+    new CongNhan("Trương Tấn C", "1999-11-11", "huế", 2000, "Abc"),
+    new CongNhan("Trương Tấn A", "1997-11-11", "quảng nam", 2000, "Abc"),
+    new CongNhan("Trương Tấn B", "1998-11-11", "đà nẵng", 2000, "Abc")
 ];
 
 function getTen(hoTen) {
@@ -44,7 +44,7 @@ function displayWorkers() {
             <td>${worker.hoTen}</td>
             <td>${formatDate(worker.ngaySinh)}</td>
             <td>${worker.diaChi}</td>
-            <td>${worker.luong.toLocaleString('vi-VN')} đ</td>
+            <td>${worker.luong.toLocaleString('vi-VN')}</td>
             <td>${worker.chucVu}</td>
         </tr>`;
         tableBody.innerHTML += row;
