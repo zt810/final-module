@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản Lý Phân Xưởng</title>
+</head>
+<body>
+
+    <h2>QUẢN LÝ CÔNG NHÂN TRONG PHÂN XƯỞNG</h2>
+    
+    <div>
+        <div>
+            <label for="fullName">Họ và tên:</label>
+            <input type="text" id="fullName" placeholder="...">
+        </div>
+        <div>
+            <label for="birthDate">Ngày sinh:</label>
+            <input type="date" id="birthDate">
+        </div>
+        <div>
+            <label for="address">Địa chỉ:</label>
+            <input type="text" id="address" placeholder="...">
+        </div>
+        <div>
+            <label for="salary">Lương:</label>
+            <input type="number" id="salary" placeholder="...">
+        </div>
+        <div>
+            <label for="position">Chức vụ:</label>
+            <select id="position">
+                <option value="Abc">Abc</option>
+                <option value="Abc">Abc</option>
+                <option value="Abc">Abc</option>
+                <option value="Abc">Abc</option>
+            </select>
+        </div>
+    </div>
+    
+    <br>
+    <div>
+        <button onclick="addNewWorker()">Thêm</button>
+    </div>
+    <br>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>STT</th>
+                <th>Họ và Tên</th>
+                <th>Ngày Sinh</th>
+                <th>Địa Chỉ</th>
+                <th>Lương</th>
+                <th>Chức Vụ</th>
+            </tr>
+        </thead>
+        <tbody id="workerTableBody">
+            </tbody>
+    </table>
+
+    <script src="c4.js"></script>
+</body>
+</html>
